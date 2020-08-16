@@ -7,9 +7,11 @@ The default location for both of these fields is the folder the program was open
 Consider moving the program to a convenient screenshot location.
 >![Folder example](https://i.imgur.com/BexSRG1.png)
 
-To change the locations, you can either type out the address or you can click on a fields respective button to the right of the buttons
+To change the locations, you can type out the address 
+OR you can click on a fields respective button to the right of the buttons
 >![pointing out the buttons to the right of the fields](https://i.imgur.com/7jSnRoQ.png)
 
 Clicking either of these buttons will open a file chooser window that will allow you to search for the desired location within a UI. 
 Press save to confirm your selection.
 >![file chooser window](https://i.imgur.com/4FOLzwk.png)
+
