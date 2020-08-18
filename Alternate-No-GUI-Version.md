@@ -12,3 +12,8 @@ While I personally find the GUI version superior, if you don't need the custom s
 1. Place the executable jar file into your desired screenshot folder.
 2. Double click the jar file or right click and select open.
 3. Done. The program will automatically run and the output images will appear in the same folder.
+
+## Project History of the new GUI Project
+Originally I was going to replace the basic version completely but I decided to create a new repository just for the GUI project.
+Thus, the coding history for the GUI version can be found within a branch of the old repository.
+>https://github.com/NoahOrtega/NMSVRscreenshotfix/tree/GUI-defunct
